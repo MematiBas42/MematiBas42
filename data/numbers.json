@@ -1,0 +1,14 @@
+{
+  "_note": "Every number drawn on the cards, with the public file it comes from. tests/test_readme_and_numbers.py re-checks them.",
+  "crank": {"forged": 469, "forged_ci": [435, 505], "cast": 308, "cast_ci": [284, 328], "ratio": 1.52, "flip_weight": 0.35},
+  "ahp": {"cr_good": 0.005, "cr_bad": 0.26, "cr_limit": 0.10, "deltas": [0.22076, 0.01215, 0.00052, 0.00005]},
+  "checks": [
+    {"id": "crank-forged", "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md", "needle": "**469 N·m** (435–505)"},
+    {"id": "crank-cast", "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md", "needle": "**308 N·m** (284–328) → ratio **1.52×**"},
+    {"id": "crank-flip", "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md", "needle": "fatigue weight of **≈ 0.35**"},
+    {"id": "ahp-cr-good", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["criteria_cr"], "value": 0.005, "abs": 0.0005},
+    {"id": "ahp-cr-bad", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["bad_cr"], "value": 0.26, "abs": 0.005},
+    {"id": "ahp-delta-0", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["power_iteration", "deltas", 0], "value": 0.22076},
+    {"id": "ahp-delta-3", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["power_iteration", "deltas", 3], "value": 0.00005}
+  ]
+}

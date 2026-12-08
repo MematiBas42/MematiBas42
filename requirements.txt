@@ -1,0 +1,2 @@
+fanuc-writer @ git+https://github.com/MematiBas42/fanuc-writer@eabc54df56f824acd7adf793b890c360197faa83
+pytest==8.3.4

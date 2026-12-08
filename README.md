@@ -1,12 +1,64 @@
-# Furkan Şahin
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Furkan Şahin, written by a robot pen path: mechanical engineering, computation, automation. I use software to make engineering work faster and easier to check.">
+</picture>
 
-I use software to make engineering work faster and easier to check. Final-year Mechanical Engineering student at İzmir Kâtip Çelebi University (English-medium, graduating 2027): I design parts in SolidWorks, program FANUC robots with Python, run fatigue and decision analyses as code, and build websites as a freelancer. Looking for a Summer 2027 internship in design, manufacturing, automation or digital transformation (İzmir / Manisa).
+<p align="center">
+  <a href="https://www.linkedin.com/in/furkan-sh"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:f-sahin46@yandex.com"><b>f-sahin46@yandex.com</b></a> &nbsp;·&nbsp;
+  Looking for a Summer 2027 internship in design, manufacturing, automation or digital transformation (İzmir / Manisa)
+</p>
 
-| Shop floor | Analysis | Software |
-|---|---|---|
-| [fanuc-writer](https://github.com/MematiBas42/fanuc-writer): typed text → single-stroke font → FANUC `.LS` robot program (Python, no dependencies)<br><br>10 SolidWorks production drawings from my internship: see my LinkedIn Featured section | [crankshaft-forged-vs-cast](https://github.com/MematiBas42/crankshaft-forged-vs-cast): parametric CAD, censored-data fatigue fits and a weighted decision<br><br>[ahp-four-doors](https://github.com/MematiBas42/ahp-four-doors): AHP/TOPSIS explained as an animated talk, numbers generated and tested in Python | [swiftkey-whisper](https://github.com/MematiBas42/swiftkey-whisper): Whisper voice typing for SwiftKey (LSPosed module)<br><br>[Div-Acer-Manager-Max](https://github.com/MematiBas42/Div-Acer-Manager-Max): asyncio daemon, IPC and unit tests for Acer laptops on Linux<br><br>[rimglobalauto.com](https://rimglobalauto.com): dealership platform I built and maintain (code is private) |
+Final-year Mechanical Engineering student at İzmir Kâtip Çelebi University (English-medium, graduating 2027). I design parts in SolidWorks, program FANUC robots with Python, run fatigue and decision analyses as code, and build websites as a freelancer.
 
-## Merged open-source contributions
+<p align="center">
+  <a href="https://github.com/MematiBas42/fanuc-writer"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-shop-dark.svg">
+    <img src="assets/card-shop-light.svg" width="49%" alt="Detail A, shop floor: fanuc-writer turns typed text into a single-stroke path and a FANUC .LS program; it ran on an LR Mate 200iD.">
+  </picture></a>
+  <a href="https://github.com/MematiBas42/crankshaft-forged-vs-cast"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-analysis-dark.svg">
+    <img src="assets/card-analysis-light.svg" width="49%" alt="Detail B, analysis: forged steel crankshaft 469 N·m against cast ductile iron 308 N·m at one million cycles, a 1.52 times ratio.">
+  </picture></a>
+  <a href="https://mematibas42.github.io/ahp-four-doors/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-decision-dark.svg">
+    <img src="assets/card-decision-light.svg" width="49%" alt="Detail C, decision: AHP power iteration converges in four steps; consistency ratio 0.005 against a 0.26 first draft and a 0.10 limit.">
+  </picture></a>
+  <a href="#shipped-software"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-software-dark.svg">
+    <img src="assets/card-software-light.svg" width="49%" alt="Detail D, software: rimglobalauto.com, swiftkey-whisper, Div-Acer-Manager-Max and 12 merged pull requests in 8 open-source projects.">
+  </picture></a>
+</p>
+
+<p align="center"><sub>
+  <a href="https://github.com/MematiBas42/fanuc-writer">fanuc-writer</a> ·
+  <a href="https://github.com/MematiBas42/crankshaft-forged-vs-cast">crankshaft-forged-vs-cast</a> ·
+  <a href="https://github.com/MematiBas42/ahp-four-doors">ahp-four-doors</a> (<a href="https://mematibas42.github.io/ahp-four-doors/">watch the talk</a>)
+</sub></p>
+
+### Same path, real robot
+
+<p align="center">
+  <img src="assets/robot.gif" width="44%" alt="A FANUC LR Mate 200iD robot writing FURKAN on paper with a pen, sped up.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pen-path-dark.svg">
+    <img src="assets/pen-path-light.svg" width="44%" alt="The same word as fanuc-writer plans it: the pen path in the robot user frame, pen-up travel moves dashed.">
+  </picture>
+</p>
+<p align="center"><sub>Left: the robot writing during my internship (sped up). Right: the path the tool generated for it.</sub></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pendant-dark.svg">
+  <img src="assets/pendant-light.svg" width="100%" alt="whoami. Role: mechanical engineering student at İKÇÜ, graduating 2027. Focus: computation, optimization, automation, AI in workflows. Seeking: Summer 2027 internship in design, manufacturing or automation, İzmir or Manisa.">
+</picture>
+
+### Shipped software
+
+- [rimglobalauto.com](https://rimglobalauto.com): dealership platform I built and maintain for a client (code is private)
+- [swiftkey-whisper](https://github.com/MematiBas42/swiftkey-whisper): Whisper voice typing for SwiftKey (LSPosed module)
+- [Div-Acer-Manager-Max](https://github.com/MematiBas42/Div-Acer-Manager-Max): asyncio daemon, IPC and unit tests for Acer laptops on Linux
+
+### Merged open-source contributions
 
 12 merged pull requests in 8 projects:
 
@@ -19,6 +71,14 @@ I use software to make engineering work faster and easier to check. Final-year M
 - [zexadev/gemini-web2api-go](https://github.com/zexadev/gemini-web2api-go): browser header adaptation, admin panel English i18n ([#38](https://github.com/zexadev/gemini-web2api-go/pull/38), [#40](https://github.com/zexadev/gemini-web2api-go/pull/40))
 - [Rahularya01/pi-antigravity](https://github.com/Rahularya01/pi-antigravity): client wire/fingerprint alignment with the official CLI ([#63](https://github.com/Rahularya01/pi-antigravity/pull/63))
 
-## Contact
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MematiBas42/MematiBas42/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/MematiBas42/MematiBas42/output/snake-light.svg" width="100%" alt="Contribution graph of the last year, eaten by a snake in the drawing colours.">
+</picture>
 
-[LinkedIn](https://www.linkedin.com/in/furkan-sh) · f-sahin46@yandex.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titleblock-dark.svg">
+  <img src="assets/titleblock-light.svg" width="100%" alt="Title block: GitHub profile, drawing MB-42, drawn by F. Şahin, checked by pytest and CI.">
+</picture>
+
+<sub>Every image on this page is generated by <a href="tools/build.py">tools/build.py</a> from <a href="data/">data/</a>, lettered with the same single-stroke font the robot used.</sub>
