@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/furkan-sh"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:f-sahin46@yandex.com"><b>f-sahin46@yandex.com</b></a> &nbsp;·&nbsp;
-  Looking for a Summer 2027 internship in design, manufacturing, automation or digital transformation (İzmir / Manisa)
+  Open to internships and graduate roles in design, manufacturing and automation (İzmir / Manisa)
 </p>
 
 Final-year Mechanical Engineering student at İzmir Kâtip Çelebi University (English-medium, graduating 2027). I design parts in SolidWorks, program FANUC robots with Python, run fatigue and decision analyses as code, and build websites as a freelancer.
@@ -46,7 +46,7 @@ Final-year Mechanical Engineering student at İzmir Kâtip Çelebi University (E
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pendant-dark.svg">
-  <img src="assets/pendant-light.svg" width="100%" alt="whoami. Role: mechanical engineering student at İKÇÜ, graduating 2027. Focus: computation, optimization, automation, AI in workflows. Seeking: Summer 2027 internship in design, manufacturing or automation, İzmir or Manisa.">
+  <img src="assets/pendant-light.svg" width="100%" alt="whoami. Role: mechanical engineering student at İKÇÜ, graduating 2027. Focus: computation, optimization, automation, AI in workflows. Seeking: internships and graduate roles in design, manufacturing or automation, İzmir or Manisa.">
 </picture>
 
 ### Shipped software
