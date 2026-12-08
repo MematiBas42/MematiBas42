@@ -117,6 +117,20 @@ def test_forbidden_filter_catches_a_planted_word():
     assert any(_sha(t) in FORBIDDEN_SHA256 for t in _tokens("Never print the password."))
 
 
+def test_talk_cards_embed_their_frame_and_link_target(out):
+    import json
+    talks = json.loads((ROOT / "data" / "profile.json").read_text(encoding="utf-8"))["talks"]
+    assert len(talks) == 3
+    for t in talks:
+        assert (ROOT / "data" / "talks" / f'{t["slug"]}.jpg').exists()
+        for theme in ("light", "dark"):
+            s = (out / f'talk-{t["slug"]}-{theme}.svg').read_text(encoding="utf-8")
+            assert "data:image/jpeg;base64," in s
+            assert t["title"] in s  # in <title>
+            assert len(s.encode()) <= 160_000
+        assert t["url"] == f'https://mematibas42.github.io/{t["slug"]}/'
+
+
 def test_titleblock_carries_revision_date(out):
     s = (out / "titleblock-dark.svg").read_text(encoding="utf-8")
     assert "<title>" in s and "2026-12-08" in s

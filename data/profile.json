@@ -2,30 +2,108 @@
   "name": "Furkan Şahin",
   "subtitle": "MECHANICAL ENGINEERING · COMPUTATION · AUTOMATION",
   "signature": "I use software to make engineering work faster and easier to check.",
-  "sheet": {"dwg": "MB-42", "title": "GITHUB PROFILE", "drawn": "F. ŞAHİN", "checked": "pytest + CI", "scale": "1:1", "sheet": "1/1"},
+  "sheet": {
+    "dwg": "MB-42",
+    "title": "GITHUB PROFILE",
+    "drawn": "F. ŞAHİN",
+    "checked": "pytest + CI",
+    "scale": "1:1",
+    "sheet": "1/1"
+  },
   "pendant": {
     "prompt": "furkan@ikcu:~$",
     "command": "whoami",
     "rows": [
-      ["Role", "Mechanical engineering student, İKÇÜ, graduating 2027"],
-      ["Focus", "computation · optimization · automation · AI in workflows"],
-      ["Tools", "SolidWorks · Python · FANUC TP/.LS · build123d · Next.js"],
-      ["Now", "final year · open-source fixes · freelance web"],
-      ["Seeking", "Summer 2027 internship: design, manufacturing, automation"],
-      ["Where", "İzmir / Manisa"]
+      [
+        "Role",
+        "Mechanical engineering student, İKÇÜ, graduating 2027"
+      ],
+      [
+        "Focus",
+        "computation · optimization · automation · AI in workflows"
+      ],
+      [
+        "Tools",
+        "SolidWorks · Python · FANUC TP/.LS · build123d · Next.js"
+      ],
+      [
+        "Now",
+        "final year · open-source fixes · freelance web"
+      ],
+      [
+        "Seeking",
+        "Summer 2027 internship: design, manufacturing, automation"
+      ],
+      [
+        "Where",
+        "İzmir / Manisa"
+      ]
     ]
   },
   "cards": {
-    "shop": {"tag": "A", "kicker": "SHOP FLOOR", "title": "fanuc-writer", "line": "typed text → single-stroke path → FANUC .LS", "foot": "ran on an LR Mate 200iD"},
-    "analysis": {"tag": "B", "kicker": "ANALYSIS", "title": "crankshaft-forged-vs-cast", "line": "moment amplitude at 10^6 cycles, 95 % interval", "foot": "choice flips at fatigue weight ≈ 0.35"},
-    "decision": {"tag": "C", "kicker": "DECISION", "title": "ahp-four-doors", "line": "power iteration converges, consistency checked", "foot": "animated talk, numbers from Python"},
-    "software": {"tag": "D", "kicker": "SOFTWARE", "title": "shipped and maintained",
+    "shop": {
+      "tag": "A",
+      "kicker": "SHOP FLOOR",
+      "title": "fanuc-writer",
+      "line": "typed text → single-stroke path → FANUC .LS",
+      "foot": "ran on an LR Mate 200iD"
+    },
+    "analysis": {
+      "tag": "B",
+      "kicker": "ANALYSIS",
+      "title": "crankshaft-forged-vs-cast",
+      "line": "moment amplitude at 10^6 cycles, 95 % interval",
+      "foot": "choice flips at fatigue weight ≈ 0.35"
+    },
+    "decision": {
+      "tag": "C",
+      "kicker": "DECISION",
+      "title": "ahp-four-doors",
+      "line": "power iteration converges, consistency checked",
+      "foot": "animated talk, numbers from Python"
+    },
+    "software": {
+      "tag": "D",
+      "kicker": "SOFTWARE",
+      "title": "shipped and maintained",
       "rows": [
-        ["rimglobalauto.com", "dealership platform, built and run for a client"],
-        ["swiftkey-whisper", "Whisper voice typing for SwiftKey"],
-        ["Div-Acer-Manager-Max", "Linux daemon + GUI for Acer laptops"],
-        ["12 merged PRs", "in 8 open-source projects"]
+        [
+          "rimglobalauto.com",
+          "dealership platform, built and run for a client"
+        ],
+        [
+          "swiftkey-whisper",
+          "Whisper voice typing for SwiftKey"
+        ],
+        [
+          "Div-Acer-Manager-Max",
+          "Linux daemon + GUI for Acer laptops"
+        ],
+        [
+          "12 merged PRs",
+          "in 8 open-source projects"
+        ]
       ]
     }
-  }
+  },
+  "talks": [
+    {
+      "slug": "ahp-four-doors",
+      "title": "Four Doors",
+      "meta": "DECISION ANALYSIS · ME341 · 5 min",
+      "url": "https://mematibas42.github.io/ahp-four-doors/"
+    },
+    {
+      "slug": "copper-free-brake-pads",
+      "title": "The Pad That Lost Its Copper",
+      "meta": "TRIBOLOGY · ME463 · 9 min",
+      "url": "https://mematibas42.github.io/copper-free-brake-pads/"
+    },
+    {
+      "slug": "tube-bank-pressure-drop",
+      "title": "Tube Bank ΔP and Pump Power",
+      "meta": "HEAT TRANSFER · ME351 · 11 min · TR",
+      "url": "https://mematibas42.github.io/tube-bank-pressure-drop/"
+    }
+  ]
 }

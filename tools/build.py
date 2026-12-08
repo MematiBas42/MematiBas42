@@ -11,6 +11,7 @@ prefers-reduced-motion. No script, no external font, no network.
 from __future__ import annotations
 
 import argparse
+import base64
 import datetime as _dt
 import json
 import math
@@ -42,7 +43,8 @@ PALETTES: Dict[str, Dict[str, str]] = {
 }
 
 SIZES = {"hero": (1280, 380), "card": (640, 400), "pendant": (1280, 480),
-         "titleblock": (1280, 96), "pen-path": (640, 800), "social": (1280, 640)}
+         "titleblock": (1280, 96), "pen-path": (640, 800), "social": (1280, 640),
+         "talk": (640, 470)}
 
 
 # --------------------------------------------------------------------------- svg
@@ -560,6 +562,29 @@ def pen_path(pal, anim=True) -> str:
     return svg.render()
 
 
+def talk_card(pal, talk: Dict[str, str], anim=True) -> str:
+    """A framed still of a talk with a play mark; the README links it to GitHub Pages."""
+    w, h = SIZES["talk"]
+    svg = Svg(w, h, pal, f'Talk: {talk["title"]} ({talk["meta"]}). Click to watch.', anim)
+    x0, y0, x1, y1 = sheet(svg, zones=False, grid_id="t")
+    p = pal
+    text(svg, talk["meta"], x0 + 22, y0 + 16, 11, p["mute"], 1.2, delay=0.3, spacing=0.5)
+    th = min(24.0, (x1 - x0 - 64) / sf.measure(talk["title"], 1.0))
+    text(svg, talk["title"], x0 + 22, y0 + 38, th, p["hi"], 2.1, delay=0.4)
+    img = (ROOT / "data" / "talks" / f'{talk["slug"]}.jpg').read_bytes()
+    ix, iy, iw, ih = x0 + 22, y0 + 84, x1 - x0 - 44, (x1 - x0 - 44) * 9 / 16
+    svg.add(f'<rect x="{_n(ix - 4)}" y="{_n(iy - 4)}" width="{_n(iw + 8)}" height="{_n(ih + 8)}" fill="none" '
+            f'stroke="{p["ink"]}" stroke-width="1.4"' + svg.a("dw", 0.2, 0.9) + "/>")
+    svg.add(f'<image x="{_n(ix)}" y="{_n(iy)}" width="{_n(iw)}" height="{_n(ih)}" preserveAspectRatio="xMidYMid slice" '
+            f'href="data:image/jpeg;base64,{base64.b64encode(img).decode()}"' + svg.a("fd", 0.6, 0.8) + "/>")
+    cx, cy = ix + iw / 2, iy + ih / 2
+    svg.add(f'<g{svg.a("fd", 1.2, 0.5)}><circle cx="{_n(cx)}" cy="{_n(cy)}" r="30" fill="{p["bg"]}" opacity=".78"/>'
+            f'<circle cx="{_n(cx)}" cy="{_n(cy)}" r="30" fill="none" stroke="{p["acc"]}" stroke-width="2.4"/>'
+            f'<path d="M{_n(cx - 9)} {_n(cy - 14)}L{_n(cx + 15)} {_n(cy)}L{_n(cx - 9)} {_n(cy + 14)}Z" fill="{p["acc"]}"/></g>')
+    text(svg, "WATCH THE TALK →", x1 - 22, y1 - 26, 11, p["acc"], 1.5, "end", delay=1.4, spacing=0.5)
+    return svg.render()
+
+
 ASSETS = {
     "hero": hero, "card-shop": card_shop, "card-analysis": card_analysis,
     "card-decision": card_decision, "card-software": card_software, "pendant": pendant,
@@ -580,6 +605,12 @@ def build_all(out: Path, rev: str | None = None) -> List[Path]:
         p = out / f"titleblock-{theme}.svg"
         p.write_text(titleblock(pal, rev), encoding="utf-8")
         written.append(p)
+        for talk in PROFILE.get("talks", []):
+            if not (ROOT / "data" / "talks" / f'{talk["slug"]}.jpg').exists():
+                continue
+            p = out / f'talk-{talk["slug"]}-{theme}.svg'
+            p.write_text(talk_card(pal, talk), encoding="utf-8")
+            written.append(p)
     return written
 
 

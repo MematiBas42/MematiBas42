@@ -24,6 +24,15 @@ Final-year Mechanical Engineering student at İzmir Kâtip Çelebi University (E
   <a href="https://github.com/MematiBas42/ahp-four-doors">ahp-four-doors</a> (<a href="https://mematibas42.github.io/ahp-four-doors/">watch the talk</a>)
 </sub></p>
 
+### Talks
+
+<p align="center">
+  <a href="https://mematibas42.github.io/ahp-four-doors/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/talk-ahp-four-doors-dark.svg"><img src="assets/talk-ahp-four-doors-light.svg" width="32%" alt="Talk: Four Doors, AHP and TOPSIS through a job choice (ME341, 5 minutes). Click to watch."></picture></a>
+  <a href="https://mematibas42.github.io/copper-free-brake-pads/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/talk-copper-free-brake-pads-dark.svg"><img src="assets/talk-copper-free-brake-pads-light.svg" width="32%" alt="Talk: The Pad That Lost Its Copper, copper-free brake friction materials (ME463 Tribology, 9 minutes). Click to watch."></picture></a>
+  <a href="https://mematibas42.github.io/tube-bank-pressure-drop/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/talk-tube-bank-pressure-drop-dark.svg"><img src="assets/talk-tube-bank-pressure-drop-light.svg" width="32%" alt="Talk in Turkish: pressure drop and pump power across a tube bank (ME351 Heat Transfer, 11 minutes). Click to watch."></picture></a>
+</p>
+<p align="center"><sub>Animated, click-through talks in the browser (→ / Space to advance). Every number on screen comes from tested Python or a cited source: <a href="https://github.com/MematiBas42/ahp-four-doors">ahp-four-doors</a> · <a href="https://github.com/MematiBas42/copper-free-brake-pads">copper-free-brake-pads</a> · <a href="https://github.com/MematiBas42/tube-bank-pressure-drop">tube-bank-pressure-drop</a></sub></p>
+
 ### Same path, real robot
 
 <p align="center">
