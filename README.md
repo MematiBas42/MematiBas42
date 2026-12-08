@@ -12,22 +12,10 @@
 Final-year Mechanical Engineering student at İzmir Kâtip Çelebi University (English-medium, graduating 2027). I design parts in SolidWorks, program FANUC robots with Python, run fatigue and decision analyses as code, and build websites as a freelancer.
 
 <p align="center">
-  <a href="https://github.com/MematiBas42/fanuc-writer"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-shop-dark.svg">
-    <img src="assets/card-shop-light.svg" width="49%" alt="Detail A, shop floor: fanuc-writer turns typed text into a single-stroke path and a FANUC .LS program; it ran on an LR Mate 200iD.">
-  </picture></a>
-  <a href="https://github.com/MematiBas42/crankshaft-forged-vs-cast"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-analysis-dark.svg">
-    <img src="assets/card-analysis-light.svg" width="49%" alt="Detail B, analysis: forged steel crankshaft 469 N·m against cast ductile iron 308 N·m at one million cycles, a 1.52 times ratio.">
-  </picture></a>
-  <a href="https://mematibas42.github.io/ahp-four-doors/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-decision-dark.svg">
-    <img src="assets/card-decision-light.svg" width="49%" alt="Detail C, decision: AHP power iteration converges in four steps; consistency ratio 0.005 against a 0.26 first draft and a 0.10 limit.">
-  </picture></a>
-  <a href="#shipped-software"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-software-dark.svg">
-    <img src="assets/card-software-light.svg" width="49%" alt="Detail D, software: rimglobalauto.com, swiftkey-whisper, Div-Acer-Manager-Max and 12 merged pull requests in 8 open-source projects.">
-  </picture></a>
+  <a href="https://github.com/MematiBas42/fanuc-writer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shop-dark.svg"><img src="assets/card-shop-light.svg" width="49%" alt="Detail A, shop floor: fanuc-writer turns typed text into a single-stroke path and a FANUC .LS program; it ran on an LR Mate 200iD."></picture></a>
+  <a href="https://github.com/MematiBas42/crankshaft-forged-vs-cast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-analysis-dark.svg"><img src="assets/card-analysis-light.svg" width="49%" alt="Detail B, analysis: forged steel crankshaft 469 N·m against cast ductile iron 308 N·m at one million cycles, a 1.52 times ratio."></picture></a>
+  <a href="https://mematibas42.github.io/ahp-four-doors/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-decision-dark.svg"><img src="assets/card-decision-light.svg" width="49%" alt="Detail C, decision: AHP power iteration converges in four steps; consistency ratio 0.005 against a 0.26 first draft and a 0.10 limit."></picture></a>
+  <a href="#shipped-software"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-software-dark.svg"><img src="assets/card-software-light.svg" width="49%" alt="Detail D, software: rimglobalauto.com, swiftkey-whisper, Div-Acer-Manager-Max and 12 merged pull requests in 8 open-source projects."></picture></a>
 </p>
 
 <p align="center"><sub>
