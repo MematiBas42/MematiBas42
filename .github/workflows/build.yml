@@ -3,7 +3,7 @@ name: build
 on:
   push:
     branches: [main]
-    paths: ["data/**", "tools/**", "tests/**", "requirements.txt", ".github/workflows/build.yml"]
+    paths: ["data/**", "fonts/**", "tools/**", "tests/**", "requirements.txt", ".github/workflows/build.yml"]
   workflow_dispatch:
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -q && sudo apt-get install -y --no-install-recommends librsvg2-bin
       - run: pip install -r requirements.txt
-      - run: python -m tools.build --rev "$(date -u +%F)"
+      - run: python -m tools.build
       - run: python -m pytest -q
       - name: Commit regenerated assets
         run: |

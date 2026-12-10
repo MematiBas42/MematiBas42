@@ -1,14 +1,189 @@
 {
   "_note": "Every number drawn on the cards, with the public file it comes from. tests/test_readme_and_numbers.py re-checks them.",
-  "crank": {"forged": 469, "forged_ci": [435, 505], "cast": 308, "cast_ci": [284, 328], "ratio": 1.52, "flip_weight": 0.35},
-  "ahp": {"cr_good": 0.005, "cr_bad": 0.26, "cr_limit": 0.10, "deltas": [0.22076, 0.01215, 0.00052, 0.00005]},
+  "crank": {
+    "forged": 469,
+    "forged_ci": [
+      435,
+      505
+    ],
+    "cast": 308,
+    "cast_ci": [
+      284,
+      328
+    ],
+    "ratio": 1.52,
+    "flip_weight": 0.35
+  },
   "checks": [
-    {"id": "crank-forged", "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md", "needle": "**469 N·m** (435–505)"},
-    {"id": "crank-cast", "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md", "needle": "**308 N·m** (284–328) → ratio **1.52×**"},
-    {"id": "crank-flip", "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md", "needle": "fatigue weight of **≈ 0.35**"},
-    {"id": "ahp-cr-good", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["criteria_cr"], "value": 0.005, "abs": 0.0005},
-    {"id": "ahp-cr-bad", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["bad_cr"], "value": 0.26, "abs": 0.005},
-    {"id": "ahp-delta-0", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["power_iteration", "deltas", 0], "value": 0.22076},
-    {"id": "ahp-delta-3", "source": "https://raw.githubusercontent.com/MematiBas42/ahp-four-doors/main/data/numbers.json", "json_path": ["power_iteration", "deltas", 3], "value": 0.00005}
-  ]
+    {
+      "id": "crank-forged",
+      "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md",
+      "needle": "**469 N·m** (435–505)"
+    },
+    {
+      "id": "crank-cast",
+      "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md",
+      "needle": "**308 N·m** (284–328) → ratio **1.52×**"
+    },
+    {
+      "id": "crank-flip",
+      "source": "https://raw.githubusercontent.com/MematiBas42/crankshaft-forged-vs-cast/main/README.md",
+      "needle": "fatigue weight of **≈ 0.35**"
+    }
+  ],
+  "sn": {
+    "_note": "Component S-N data of the crankshaft study: Williams & Fatemi 2007 Table 3.1 tests and the censored fit M = M(1e6) (N/1e6)^(1/k) from calc/component_sn.py.",
+    "fit": {
+      "forged": {
+        "m_1e6": 468.91,
+        "k": -11.9524
+      },
+      "cast": {
+        "m_1e6": 307.99,
+        "k": -6.8575
+      }
+    },
+    "tests": [
+      [
+        "FS-2",
+        "forged",
+        630,
+        29248,
+        0
+      ],
+      [
+        "FS-3",
+        "forged",
+        630,
+        45302,
+        0
+      ],
+      [
+        "FS-4",
+        "forged",
+        630,
+        58236,
+        0
+      ],
+      [
+        "FS-5",
+        "forged",
+        517,
+        145000,
+        0
+      ],
+      [
+        "FS-6",
+        "forged",
+        517,
+        98741,
+        0
+      ],
+      [
+        "FS-7",
+        "forged",
+        517,
+        204174,
+        0
+      ],
+      [
+        "FS-9",
+        "forged",
+        431,
+        2090000,
+        1
+      ],
+      [
+        "FS-10",
+        "forged",
+        431,
+        3980000,
+        1
+      ],
+      [
+        "FS-8",
+        "forged",
+        350,
+        3240000,
+        1
+      ],
+      [
+        "CI-2",
+        "cast",
+        630,
+        7132,
+        0
+      ],
+      [
+        "CI-3",
+        "cast",
+        630,
+        9256,
+        0
+      ],
+      [
+        "CI-4",
+        "cast",
+        630,
+        8021,
+        0
+      ],
+      [
+        "CI-5",
+        "cast",
+        517,
+        25512,
+        0
+      ],
+      [
+        "CI-6",
+        "cast",
+        517,
+        24096,
+        0
+      ],
+      [
+        "CI-7",
+        "cast",
+        517,
+        37380,
+        0
+      ],
+      [
+        "CI-1",
+        "cast",
+        431,
+        75200,
+        0
+      ],
+      [
+        "CI-9",
+        "cast",
+        431,
+        78367,
+        0
+      ],
+      [
+        "CI-10",
+        "cast",
+        431,
+        82200,
+        0
+      ],
+      [
+        "CI-8",
+        "cast",
+        350,
+        920783,
+        0
+      ],
+      [
+        "CI-11",
+        "cast",
+        350,
+        301774,
+        0
+      ]
+    ]
+  }
 }

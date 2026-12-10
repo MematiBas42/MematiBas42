@@ -1,108 +1,73 @@
 {
-  "name": "Furkan Şahin",
-  "subtitle": "MECHANICAL ENGINEERING · COMPUTATION · AUTOMATION",
   "signature": "I use software to make engineering work faster and easier to check.",
-  "sheet": {
-    "dwg": "MB-42",
-    "title": "GITHUB PROFILE",
-    "drawn": "F. ŞAHİN",
-    "checked": "pytest + CI",
-    "scale": "1:1",
-    "sheet": "1/1"
+  "hero": {
+    "kicker": "MECHANICAL ENGINEERING · İKÇÜ · CLASS OF 2027",
+    "place": "İZMİR, TÜRKİYE",
+    "lines": ["I use software to make", "engineering work faster", "and easier to check."],
+    "accent": "faster",
+    "sub": "Final-year mechanical engineering student at İzmir Kâtip Çelebi University, taught in English. I design parts in SolidWorks, program FANUC robots with Python, and run fatigue and decision analyses as code.",
+    "facts": [
+      ["Focus", "Design · Analysis · Automation"],
+      ["Open to", "Internships · Graduate roles"],
+      ["Where", "İzmir / Manisa"]
+    ],
+    "figure": "FIG. 1  CRANKSHAFT S–N · WILLIAMS 2007"
   },
-  "pendant": {
-    "prompt": "furkan@ikcu:~$",
-    "command": "whoami",
-    "rows": [
-      [
-        "Role",
-        "Mechanical engineering student, İKÇÜ, graduating 2027"
-      ],
-      [
-        "Focus",
-        "computation · optimization · automation · AI in workflows"
-      ],
-      [
-        "Tools",
-        "SolidWorks · Python · FANUC TP/.LS · build123d · Next.js"
-      ],
-      [
-        "Now",
-        "final year · open-source fixes · freelance web"
-      ],
-      [
-        "Seeking",
-        "Internships and graduate roles: design, manufacturing, automation"
-      ],
-      [
-        "Where",
-        "İzmir / Manisa"
-      ]
-    ]
-  },
-  "cards": {
-    "shop": {
-      "tag": "A",
-      "kicker": "SHOP FLOOR",
+  "rows": [
+    {
+      "id": "fanuc",
+      "no": "01",
       "title": "fanuc-writer",
-      "line": "typed text → single-stroke path → FANUC .LS",
-      "foot": "ran on an LR Mate 200iD"
+      "line": "Typed text to a single-stroke pen path and a FANUC .LS program.",
+      "tag": "SHOP FLOOR · PYTHON, NO DEPENDENCIES",
+      "figure": {"value": "200iD", "label": "RAN ON AN LR MATE"},
+      "url": "https://github.com/MematiBas42/fanuc-writer"
     },
-    "analysis": {
-      "tag": "B",
-      "kicker": "ANALYSIS",
+    {
+      "id": "crank",
+      "no": "02",
       "title": "crankshaft-forged-vs-cast",
-      "line": "moment amplitude at 10^6 cycles, 95 % interval",
-      "foot": "choice flips at fatigue weight ≈ 0.35"
+      "line": "Forged steel vs cast iron: CAD, fatigue fit, casting hot spots, decision.",
+      "tag": "ANALYSIS · BUILD123D · CENSORED MLE",
+      "figure": {"value": "×1.52", "label": "FATIGUE MOMENT AT 10⁶ CYCLES"},
+      "url": "https://github.com/MematiBas42/crankshaft-forged-vs-cast"
     },
-    "decision": {
-      "tag": "C",
-      "kicker": "DECISION",
-      "title": "ahp-four-doors",
-      "line": "power iteration converges, consistency checked",
-      "foot": "animated talk, numbers from Python"
+    {
+      "id": "web",
+      "no": "03",
+      "title": "rimglobalauto.com",
+      "line": "Dealership platform I built and run for a client.",
+      "tag": "SOFTWARE · NEXT.JS · POSTGRESQL",
+      "figure": {"value": "3", "label": "LANGUAGES · EN · TR · AR"},
+      "url": "https://rimglobalauto.com"
     },
-    "software": {
-      "tag": "D",
-      "kicker": "SOFTWARE",
-      "title": "shipped and maintained",
-      "rows": [
-        [
-          "rimglobalauto.com",
-          "dealership platform, built and run for a client"
-        ],
-        [
-          "swiftkey-whisper",
-          "Whisper voice typing for SwiftKey"
-        ],
-        [
-          "Div-Acer-Manager-Max",
-          "Linux daemon + GUI for Acer laptops"
-        ],
-        [
-          "12 merged PRs",
-          "in 8 open-source projects"
-        ]
-      ]
+    {
+      "id": "oss",
+      "no": "04",
+      "title": "Open-source fixes",
+      "line": "Fixes in KernelSU-Next, dots-hyprland, FloppyCompanion and more.",
+      "tag": "UPSTREAM · KERNEL, DRIVER, DESKTOP",
+      "figure": {"value": "12", "label": "MERGED PRS IN 8 PROJECTS"},
+      "url": "https://github.com/search?q=author%3AMematiBas42+is%3Apr+is%3Amerged&type=pullrequests"
     }
-  },
+  ],
   "talks": [
     {
       "slug": "ahp-four-doors",
-      "title": "Four Doors",
-      "meta": "DECISION ANALYSIS · ME341 · 5 min",
+      "title": "Four Doors: AHP and TOPSIS",
+      "meta": "ME341 · DECISION · 5 MIN",
       "url": "https://mematibas42.github.io/ahp-four-doors/"
     },
     {
       "slug": "copper-free-brake-pads",
       "title": "The Pad That Lost Its Copper",
-      "meta": "TRIBOLOGY · ME463 · 9 min",
+      "meta": "ME463 · TRIBOLOGY · 9 MIN",
       "url": "https://mematibas42.github.io/copper-free-brake-pads/"
     },
     {
       "slug": "tube-bank-pressure-drop",
       "title": "Tube Bank ΔP and Pump Power",
-      "meta": "HEAT TRANSFER · ME351 · 11 min · TR",
+      "meta": "ME351 · HEAT TRANSFER · 11 MIN · TR",
       "url": "https://mematibas42.github.io/tube-bank-pressure-drop/"
     }
   ]
