@@ -208,6 +208,13 @@ def test_text_that_does_not_fit_breaks_the_build(monkeypatch):
         build.row(build.PALETTES["light"], rows[0])
 
 
+def test_every_public_project_repo_has_a_social_preview():
+    repos = {s[0] for s in build.SOCIAL}
+    talks = {t["slug"] for t in PROFILE["talks"]}
+    rows = {r["url"].rsplit("/", 1)[1] for r in PROFILE["rows"] if r["url"].startswith("https://github.com/MematiBas42/")}
+    assert talks | rows <= repos
+
+
 def test_social_previews(tmp_path):
     pngs = build.build_social(tmp_path)
     assert len(pngs) >= 3

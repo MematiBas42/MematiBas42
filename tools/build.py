@@ -363,6 +363,8 @@ SOCIAL = [
     ("fanuc-writer", "Typed text to a single-stroke pen path and a FANUC .LS robot program.", "fanuc"),
     ("crankshaft-forged-vs-cast", "Forged steel vs cast ductile iron crankshaft, from CAD to a decision, as reproducible Python.", "crank"),
     ("ahp-four-doors", "AHP and TOPSIS as a 5-minute animated talk, numbers from tested Python.", None),
+    ("copper-free-brake-pads", "The Pad That Lost Its Copper: a 9-minute animated talk on copper-free brake friction materials.", None),
+    ("tube-bank-pressure-drop", "Pressure drop and pump power across an in-line tube bank, an animated talk in Turkish.", None),
     ("swiftkey-whisper", "Whisper voice typing for Microsoft SwiftKey (LSPosed module).", None),
     ("Div-Acer-Manager-Max", "Fan, power and battery control for Acer laptops on Linux.", None),
 ]
